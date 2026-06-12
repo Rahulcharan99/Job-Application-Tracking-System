@@ -1,0 +1,8 @@
+{
+  "migrationsTable": "pgmigrations",
+  "dir": "src/migrations",
+  "direction": "up",
+  "databaseUrl": {
+    "env": "DATABASE_URL"
+  }
+}
